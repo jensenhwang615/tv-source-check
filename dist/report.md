@@ -1,17 +1,17 @@
 # 源可用性报告
 
-检测时间: 2027-01-01 12:33 (UTC+8)　耗时 103s
+检测时间: 2027-01-01 22:08 (UTC+8)　耗时 105s
 
-**共 333 条 · 可用 130 (43%) · 失效 158 · 可疑 15 · 被限流 28 · 跳过 2**
+**共 332 条 · 可用 129 (42%) · 失效 157 · 可疑 18 · 被限流 26 · 跳过 2**
 
 ## 按分组
 
 | 分组 | 可用 / 总数 | 被限流 | 可用率 |
 |---|---|---|---|
-| 香港 | 46 / 125 | 12 | 41% |
-| 广东 | 18 / 92 | 6 | 21% |
-| 央视 | 43 / 72 | 2 | 61% |
-| 体育 | 18 / 31 | 1 | 60% |
+| 香港 | 48 / 125 | 10 | 42% |
+| 广东 | 14 / 91 | 6 | 16% |
+| 央视 | 42 / 72 | 1 | 59% |
+| 体育 | 20 / 31 | 2 | 69% |
 | 体育·国际免费 | 5 / 6 | 0 | 83% |
 | 体育·足球(第三方) | 0 / 4 | 4 | — |
 | Sports | 0 / 2 | 2 | — |
@@ -19,7 +19,7 @@
 
 ## 被限流（不是失效）
 
-以下 28 条来自 `ali.hlspull.yximgs.com`, `bantel-cdn1.iptvperu.tv`, `barinaslive1.boldmss.com`, `bp-livetytv.bestv.cn`, `gcalic.v.myalicdn.com`, `gcksc.v.kcdnvip.com`, `go.bkpcp.top`, `hoytv-live-stream.hoy.tv`, `lilac19.pontiscloud.com`, `livepull-tcms.sztv.com.cn`, `pili-live-rtmp.tvliving.gdmztv.com`, `rthktv31-live.akamaized.net`, `rthktv32-live.akamaized.net`, `rthktv33-live.akamaized.net`, `rthktv34-live.akamaized.net`, `rthktv35-live.akamaized.net`, `t.061899.xyz`, `webcast.hkstv.tv`, `zdf-hls-19.akamaized.net`。这些地址此前实测可播，本次是本机 IP 被站点限流/封锁才失败；**已保留在 valid.m3u 里**，换个 IP（家里宽带、手机热点）通常就能看。
+以下 26 条来自 `8.138.7.223`, `ali.hlspull.yximgs.com`, `bantel-cdn1.iptvperu.tv`, `barinaslive1.boldmss.com`, `bp-livetytv.bestv.cn`, `gcalic.v.myalicdn.com`, `gcksc.v.kcdnvip.com`, `hoytv-live-stream.hoy.tv`, `lilac19.pontiscloud.com`, `livepull-tcms.sztv.com.cn`, `pili-live-rtmp.tvliving.gdmztv.com`, `rthktv32-live.akamaized.net`, `rthktv33-live.akamaized.net`, `rthktv34-live.akamaized.net`, `rthktv35-live.akamaized.net`, `t.061899.xyz`, `zdf-hls-19.akamaized.net`。这些地址此前实测可播，本次是本机 IP 被站点限流/封锁才失败；**已保留在 valid.m3u 里**，换个 IP（家里宽带、手机热点）通常就能看。
 
 
 ## 失效 / 可疑明细
@@ -30,19 +30,20 @@
 | 河源公共 | 广东 | DEAD | 超时 >8.0s | -ms |
 | 河源综合 | 广东 | DEAD | 超时 >8.0s | -ms |
 | 番禺综合 | 广东 | DEAD | 超时 >8.0s | -ms |
-| 广东卫视 | 广东 | DEAD | 返回提示文字而非视频流: {"error":"\u9891\u9053 guangdonghd \u6ca1\u6709\u914d\u7f6e\u4efb\u4f5 | 120ms |
-| 广东卫视 (线路2) | 广东 | DEAD | 返回提示文字而非视频流: {"error":"\u9891\u9053 gdws \u6ca1\u6709\u914d\u7f6e\u4efb\u4f55\u670d | 61ms |
-| 珠江频道 | 广东 | DEAD | 返回提示文字而非视频流: {"error":"\u9891\u9053 zhujianghd \u6ca1\u6709\u914d\u7f6e\u4efb\u4f55 | 61ms |
-| 广东体育 | 广东 | DEAD | 返回提示文字而非视频流: {"error":"\u9891\u9053 guangdongty \u6ca1\u6709\u914d\u7f6e\u4efb\u4f5 | 61ms |
-| 深圳卫视 | 广东 | DEAD | 返回提示文字而非视频流: {"error":"\u9891\u9053 shenzhenhd \u6ca1\u6709\u914d\u7f6e\u4efb\u4f55 | 61ms |
-| 深圳卫视 (线路2) | 广东 | DEAD | 返回提示文字而非视频流: {"error":"\u9891\u9053 szws \u6ca1\u6709\u914d\u7f6e\u4efb\u4f55\u670d | 61ms |
-| 深圳都市 | 广东 | DEAD | 返回提示文字而非视频流: {"error":"\u9891\u9053 szmv \u6ca1\u6709\u914d\u7f6e\u4efb\u4f55\u670d | 61ms |
-| 南方卫视 | 广东 | DEAD | 返回提示文字而非视频流: {"error":"\u9891\u9053 nanfang \u6ca1\u6709\u914d\u7f6e\u4efb\u4f55\u6 | 61ms |
-| 大湾区卫视 | 广东 | DEAD | 返回提示文字而非视频流: {"error":"\u9891\u9053 dawanqu \u6ca1\u6709\u914d\u7f6e\u4efb\u4f55\u6 | 61ms |
-| 广东影视 | 广东 | DEAD | 返回提示文字而非视频流: {"error":"\u9891\u9053 gdys \u6ca1\u6709\u914d\u7f6e\u4efb\u4f55\u670d | 61ms |
-| 广东都市 | 广东 | DEAD | 返回提示文字而非视频流: {"error":"\u9891\u9053 gdds \u6ca1\u6709\u914d\u7f6e\u4efb\u4f55\u670d | 61ms |
+| 广东卫视 | 广东 | DEAD | 返回提示文字而非视频流: {"error":"\u9891\u9053 guangdonghd \u6ca1\u6709\u914d\u7f6e\u4efb\u4f5 | 37ms |
+| 广东卫视 (线路2) | 广东 | DEAD | 返回提示文字而非视频流: {"error":"\u9891\u9053 gdws \u6ca1\u6709\u914d\u7f6e\u4efb\u4f55\u670d | 20ms |
+| 珠江频道 | 广东 | DEAD | 返回提示文字而非视频流: {"error":"\u9891\u9053 zhujianghd \u6ca1\u6709\u914d\u7f6e\u4efb\u4f55 | 20ms |
+| 广东体育 | 广东 | DEAD | 返回提示文字而非视频流: {"error":"\u9891\u9053 guangdongty \u6ca1\u6709\u914d\u7f6e\u4efb\u4f5 | 20ms |
+| 深圳卫视 | 广东 | DEAD | 返回提示文字而非视频流: {"error":"\u9891\u9053 shenzhenhd \u6ca1\u6709\u914d\u7f6e\u4efb\u4f55 | 20ms |
+| 深圳卫视 (线路2) | 广东 | DEAD | 返回提示文字而非视频流: {"error":"\u9891\u9053 szws \u6ca1\u6709\u914d\u7f6e\u4efb\u4f55\u670d | 20ms |
+| 深圳都市 | 广东 | DEAD | 返回提示文字而非视频流: {"error":"\u9891\u9053 szmv \u6ca1\u6709\u914d\u7f6e\u4efb\u4f55\u670d | 20ms |
+| 南方卫视 | 广东 | DEAD | 返回提示文字而非视频流: {"error":"\u9891\u9053 nanfang \u6ca1\u6709\u914d\u7f6e\u4efb\u4f55\u6 | 21ms |
+| 大湾区卫视 | 广东 | DEAD | 返回提示文字而非视频流: {"error":"\u9891\u9053 dawanqu \u6ca1\u6709\u914d\u7f6e\u4efb\u4f55\u6 | 21ms |
+| 广东公共 | 广东 | DEAD | 返回提示文字而非视频流: {"error":"\u9891\u9053 gdgg \u6ca1\u6709\u914d\u7f6e\u4efb\u4f55\u670d | 20ms |
+| 广东影视 | 广东 | DEAD | 返回提示文字而非视频流: {"error":"\u9891\u9053 gdys \u6ca1\u6709\u914d\u7f6e\u4efb\u4f55\u670d | 20ms |
+| 广东都市 | 广东 | DEAD | 返回提示文字而非视频流: {"error":"\u9891\u9053 gdds \u6ca1\u6709\u914d\u7f6e\u4efb\u4f55\u670d | 20ms |
 | 翡翠台 | 香港 | DEAD | 超时 >8.0s | -ms |
-| Sportitalia（意大利官方免费） | 体育·国际免费 | DEAD | 连接失败/DNS 解析不了 | -ms |
+| Sportitalia（意大利官方免费） | 体育·国际免费 | DEAD | 超时 >8.0s | -ms |
 | CCTV-世界地理 | 央视 | DEAD | 连接失败/DNS 解析不了 | -ms |
 | CCTV-兵器科技 | 央视 | DEAD | 连接失败/DNS 解析不了 | -ms |
 | CCTV-卫生健康 | 央视 | DEAD | 连接失败/DNS 解析不了 | -ms |
@@ -56,27 +57,27 @@
 | CCTV-风云剧场 | 央视 | DEAD | 连接失败/DNS 解析不了 | -ms |
 | CCTV-风云足球 | 央视 | DEAD | 连接失败/DNS 解析不了 | -ms |
 | CCTV-风云音乐 | 央视 | DEAD | 连接失败/DNS 解析不了 | -ms |
-| CCTV发现之旅 | 央视 | DEAD | HTTP 429 | 2815ms |
-| CCTV老故事 | 央视 | DEAD | HTTP 429 | 843ms |
-| CGTN Documentary English Ⓢ | 央视 | DEAD | 变体: 连接失败/DNS 解析不了 | 515ms |
-| CGTN Español | 央视 | DEAD | 变体: 连接失败/DNS 解析不了 | 86ms |
-| CGTN Français | 央视 | DEAD | 变体: 连接失败/DNS 解析不了 | 86ms |
-| CGTN Pусский | 央视 | DEAD | 变体: 连接失败/DNS 解析不了 | 86ms |
-| Guangdong Satellite TV [Not 24/7] | 广东 | DEAD | HTTP 404 | 931ms |
-| 东莞生活资讯 | 广东 | DEAD | HTTP 404 | 6925ms |
+| CCTV发现之旅 | 央视 | DEAD | HTTP 429 | 2447ms |
+| CCTV老故事 | 央视 | DEAD | HTTP 429 | 822ms |
+| CGTN Documentary English Ⓢ | 央视 | DEAD | 变体: 连接失败/DNS 解析不了 | 288ms |
+| CGTN Español | 央视 | DEAD | 变体: 连接失败/DNS 解析不了 | 81ms |
+| CGTN Français | 央视 | DEAD | 变体: 连接失败/DNS 解析不了 | 44ms |
+| CGTN Pусский | 央视 | DEAD | 变体: 连接失败/DNS 解析不了 | 40ms |
+| Guangdong Satellite TV [Not 24/7] | 广东 | DEAD | HTTP 404 | 1041ms |
+| 东莞生活资讯 | 广东 | DEAD | HTTP 404 | 7149ms |
 | 云浮公共 | 广东 | DEAD | 连接失败/DNS 解析不了 | -ms |
 | 云浮综合 | 广东 | DEAD | 连接失败/DNS 解析不了 | -ms |
 | 南方卫视 | 广东 | DEAD | 超时 >8.0s | -ms |
 | 嘉佳卡通 | 广东 | DEAD | 超时 >8.0s | -ms |
-| 大湾区卫视 | 广东 | DEAD | HTTP 429 | 835ms |
+| 大湾区卫视 | 广东 | DEAD | HTTP 429 | 848ms |
 | 大湾区卫视 | 广东 | DEAD | 超时 >8.0s | -ms |
 | 广东-广州塔与海心桥视角 | 广东 | DEAD | 连接失败/DNS 解析不了 | -ms |
 | 广东-车八岭国家级自然保护区 | 广东 | DEAD | 连接失败/DNS 解析不了 | -ms |
 | 广东公共 | 广东 | DEAD | 连接失败/DNS 解析不了 | -ms |
 | 广东卫视 | 广东 | DEAD | 连接失败/DNS 解析不了 | -ms |
-| 广东卫视 | 广东 | DEAD | HTTP 429 | 822ms |
-| 广东卫视 | 广东 | DEAD | HTTP 404 | 1360ms |
-| 广东卫视4K | 广东 | DEAD | HTTP 404 | 1174ms |
+| 广东卫视 | 广东 | DEAD | HTTP 429 | 838ms |
+| 广东卫视 | 广东 | DEAD | HTTP 404 | 1449ms |
+| 广东卫视4K | 广东 | DEAD | HTTP 404 | 1830ms |
 | 广东大湾区 | 广东 | DEAD | 连接失败/DNS 解析不了 | -ms |
 | 广东少儿 | 广东 | DEAD | 超时 >8.0s | -ms |
 | 广东影视 | 广东 | DEAD | 超时 >8.0s | -ms |
@@ -86,14 +87,15 @@
 | 广东经济科教 | 广东 | DEAD | 超时 >8.0s | -ms |
 | 广州影视 | 广东 | DEAD | 超时 >8.0s | -ms |
 | 广州法治 | 广东 | DEAD | 超时 >8.0s | -ms |
+| 广州竞赛 | 广东 | DEAD | 变体: HTTP 403 | 438ms |
 | 河源公共 | 广东 | DEAD | 超时 >8.0s | -ms |
 | 河源综合 | 广东 | DEAD | 超时 >8.0s | -ms |
 | 深圳东部 | 广东 | DEAD | 连接失败/DNS 解析不了 | -ms |
 | 深圳众创TV | 广东 | DEAD | 连接失败/DNS 解析不了 | -ms |
 | 深圳卫视 | 广东 | DEAD | 连接失败/DNS 解析不了 | -ms |
-| 深圳卫视 | 广东 | DEAD | HTTP 404 | 1173ms |
-| 深圳卫视 | 广东 | DEAD | HTTP 500 | 1634ms |
-| 深圳卫视4K | 广东 | DEAD | HTTP 404 | 1610ms |
+| 深圳卫视 | 广东 | DEAD | HTTP 404 | 1233ms |
+| 深圳卫视 | 广东 | DEAD | HTTP 500 | 1526ms |
+| 深圳卫视4K | 广东 | DEAD | HTTP 404 | 2069ms |
 | 深圳龙岗 | 广东 | DEAD | 连接失败/DNS 解析不了 | -ms |
 | 清新公共 | 广东 | DEAD | 连接失败/DNS 解析不了 | -ms |
 | 清新综合 | 广东 | DEAD | 连接失败/DNS 解析不了 | -ms |
@@ -112,9 +114,9 @@
 | BSTV (Hong Kong) (576p) | 香港 | DEAD | 超时 >8.0s | -ms |
 | Canal Macau | 香港 | DEAD | 超时 >8.0s | -ms |
 | Golden Jade (1080p) | 香港 | DEAD | 超时 >8.0s | -ms |
-| HOY 76 | 香港 | DEAD | HTTP 404 | 1272ms |
-| HOY 77 | 香港 | DEAD | HTTP 404 | 1113ms |
-| HOY 78 | 香港 | DEAD | HTTP 404 | 1115ms |
+| HOY 76 | 香港 | DEAD | HTTP 404 | 1358ms |
+| HOY 77 | 香港 | DEAD | HTTP 404 | 1164ms |
+| HOY 78 | 香港 | DEAD | HTTP 404 | 1164ms |
 | HOY资讯台 | 香港 | DEAD | 连接失败/DNS 解析不了 | -ms |
 | Jade (1080p) | 香港 | DEAD | 超时 >8.0s | -ms |
 | Phoenix Chinese Channel (720p) | 香港 | DEAD | 超时 >8.0s | -ms |
@@ -124,36 +126,35 @@
 | TDM Ou Mun | 香港 | DEAD | 超时 >8.0s | -ms |
 | TDM Sport | 香港 | DEAD | 超时 >8.0s | -ms |
 | TVB Finance (Sports & Information Channel) | 香港 | DEAD | 连接失败/DNS 解析不了 | -ms |
-| TVB J1 | 香港 | DEAD | HTTP 409 | 608ms |
+| TVB J1 | 香港 | DEAD | HTTP 409 | 439ms |
 | TVB News Channel | 香港 | DEAD | 连接失败/DNS 解析不了 | -ms |
 | TVB Plus | 香港 | DEAD | 连接失败/DNS 解析不了 | -ms |
-| TVB Plus | 香港 | DEAD | 变体: HTTP 502 | 211ms |
+| TVB Plus | 香港 | DEAD | 变体: HTTP 502 | 190ms |
 | TVBS欢乐台 | 香港 | DEAD | 连接失败/DNS 解析不了 | -ms |
-| TVB无线新闻 | 香港 | DEAD | HTTP 523 | 4541ms |
+| TVB无线新闻 | 香港 | DEAD | HTTP 523 | 3605ms |
 | TVB无线新闻（备用） | 香港 | DEAD | 超时 >8.0s | -ms |
 | TVB无线星河 | 香港 | DEAD | 超时 >8.0s | -ms |
-| TVB明珠台 | 香港 | DEAD | 响应体为空 | 2951ms |
-| TVB星河 | 香港 | DEAD | HTTP 404 | 986ms |
-| TVB星河 | 香港 | DEAD | HTTP 404 | 972ms |
+| TVB明珠台 | 香港 | DEAD | 响应体为空 | 3303ms |
+| TVB星河 | 香港 | DEAD | HTTP 404 | 943ms |
+| TVB星河 | 香港 | DEAD | HTTP 404 | 1023ms |
 | TVB生活台 | 香港 | DEAD | 连接失败/DNS 解析不了 | -ms |
-| TVB翡翠台 | 香港 | DEAD | HTTP 404 | 1173ms |
-| TVB翡翠台 | 香港 | DEAD | HTTP 523 | 3155ms |
+| TVB翡翠台 | 香港 | DEAD | HTTP 404 | 1233ms |
+| TVB翡翠台 | 香港 | DEAD | HTTP 523 | 2910ms |
 | TVB翡翠台（备用） | 香港 | DEAD | 超时 >8.0s | -ms |
 | VIUTV1 | 香港 | DEAD | 连接失败/DNS 解析不了 | -ms |
 | Viu6 | 香港 | DEAD | 连接失败/DNS 解析不了 | -ms |
-| ViuTVsix | 香港 | DEAD | HTTP 404 | 1114ms |
+| ViuTVsix | 香港 | DEAD | HTTP 404 | 1169ms |
 | iHOY 爱历史 | 香港 | DEAD | 连接失败/DNS 解析不了 | -ms |
-| 凤凰中文台 | 香港 | DEAD | HTTP 404 | 1173ms |
+| 凤凰中文台 | 香港 | DEAD | HTTP 404 | 1234ms |
 | 凤凰中文高清 | 香港 | DEAD | 连接失败/DNS 解析不了 | -ms |
 | 凤凰卫视 | 香港 | DEAD | 连接失败/DNS 解析不了 | -ms |
 | 凤凰电影 | 香港 | DEAD | 连接失败/DNS 解析不了 | -ms |
 | 凤凰资讯 | 香港 | DEAD | 连接失败/DNS 解析不了 | -ms |
-| 凤凰资讯台 | 香港 | DEAD | HTTP 404 | 1173ms |
+| 凤凰资讯台 | 香港 | DEAD | HTTP 404 | 1233ms |
 | 凤凰资讯高清 | 香港 | DEAD | 连接失败/DNS 解析不了 | -ms |
 | 凤凰香港 | 香港 | DEAD | 连接失败/DNS 解析不了 | -ms |
-| 凤凰香港台 | 香港 | DEAD | HTTP 404 | 1174ms |
-| 华丽翡翠台 | 香港 | DEAD | HTTP 523 | 2915ms |
-| 华丽翡翠台 | 香港 | DEAD | 超时 >8.0s | -ms |
+| 凤凰香港台 | 香港 | DEAD | HTTP 404 | 1233ms |
+| 华丽翡翠台 | 香港 | DEAD | HTTP 523 | 3167ms |
 | 房山无线频道 | 香港 | DEAD | 连接失败/DNS 解析不了 | -ms |
 | 房山有线频道 | 香港 | DEAD | 连接失败/DNS 解析不了 | -ms |
 | 无线新闻台 | 香港 | DEAD | 超时 >8.0s | -ms |
@@ -162,51 +163,52 @@
 | 澳视澳门 | 香港 | DEAD | SSL 握手失败 | -ms |
 | 石景山有线 | 香港 | DEAD | 超时 >8.0s | -ms |
 | 翡翠台 backup | 香港 | DEAD | 连接失败/DNS 解析不了 | -ms |
-| 香港卫视 | 香港 | DEAD | HTTP 404 | 1174ms |
+| 香港卫视 | 香港 | DEAD | HTTP 404 | 1233ms |
 | 香港卫视 | 香港 | DEAD | 连接失败/DNS 解析不了 | -ms |
-| FIFA+ | 体育 | DEAD | HTTP 404 | 1390ms |
-| Sportitalia (1080p) | 体育 | DEAD | 连接失败/DNS 解析不了 | -ms |
-| Sportitalia 24 (720p) [Geo-blocked] | 体育 | DEAD | HTTP 404 | 1162ms |
-| Sportitalia LIVE24 | 体育 | DEAD | HTTP 404 | 1011ms |
-| Sportitalia Motori (720p) [Geo-blocked] | 体育 | DEAD | HTTP 404 | 824ms |
-| Sportitalia Solocalcio (1080p) | 体育 | DEAD | 连接失败/DNS 解析不了 | -ms |
+| FIFA+ | 体育 | DEAD | HTTP 404 | 1468ms |
+| Sportitalia 24 (720p) [Geo-blocked] | 体育 | DEAD | HTTP 404 | 1051ms |
+| Sportitalia LIVE24 | 体育 | DEAD | HTTP 404 | 1025ms |
+| Sportitalia Motori (720p) [Geo-blocked] | 体育 | DEAD | HTTP 404 | 829ms |
 | WOWOWライブ | 体育 | DEAD | InvalidURL | -ms |
 | 五星体育 | 体育 | DEAD | SSL 握手失败 | -ms |
-| 五星体育 | 体育 | DEAD | HTTP 404 | 1174ms |
-| 五星体育 | 体育 | DEAD | 返回提示文字而非视频流: 此时段不提供电视网络转播服务 | 988ms |
-| 劲爆体育 | 体育 | DEAD | HTTP 429 | 822ms |
+| 五星体育 | 体育 | DEAD | HTTP 404 | 1233ms |
+| 劲爆体育 | 体育 | DEAD | HTTP 429 | 837ms |
 | 劲爆体育 | 体育 | DEAD | 连接失败/DNS 解析不了 | -ms |
-| CCTV-1 HD (1080p) | 央视 | DEAD | 返回提示文字而非视频流: the content is not available in your area | 115ms |
-| CCTV-4K HD (1080p) | 央视 | DEAD | 返回提示文字而非视频流: {"error":"\u9891\u9053 cctv4khd \u6ca1\u6709\u914d\u7f6e\u4efb\u4f55\u | 230ms |
-| CCTV-5+ (1080p) | 央视 | DEAD | 变体: HTTP 404 | 71ms |
-| CCTV-6 [Geo-blocked] | 央视 | DEAD | HTTP 500 | 1618ms |
-| CCTV-9 (576i) | 央视 | DEAD | 变体: 超时 >8.0s | 34ms |
-| CCTV-16 HD (1080p) | 央视 | DEAD | 返回提示文字而非视频流: the content is not available in your area | 61ms |
-| CCTV-5 体育 | 央视 | DEAD | 返回提示文字而非视频流: the content is not available in your area | 61ms |
-| CCTV-5 体育 | 央视 | DEAD | 返回提示文字而非视频流: the content is not available in your area | 61ms |
-| 珠江卫视 | 广东 | SUSPECT | 返回网页而非视频流 | 137ms |
-| 翡翠台 (线路2) | 香港 | SUSPECT | 返回网页而非视频流 | 31ms |
-| 明珠台 (线路2) | 香港 | SUSPECT | 返回网页而非视频流 | 31ms |
-| 广东体育 | 广东 | SUSPECT | 返回网页而非视频流 | 480ms |
-| 广东珠江 | 广东 | SUSPECT | 返回网页而非视频流 | 44ms |
-| 珠江卫视 | 广东 | SUSPECT | 返回网页而非视频流 | 32ms |
-| HOY78 | 香港 | SUSPECT | 返回网页而非视频流 | 139ms |
-| Pearl | 香港 | SUSPECT | 分片 HTTP 404 | 533ms |
-| 明珠台 | 香港 | SUSPECT | 返回网页而非视频流 | 31ms |
-| 有线新闻 | 香港 | SUSPECT | 返回网页而非视频流 | 32ms |
-| 港台电视31 | 香港 | SUSPECT | 返回网页而非视频流 | 72ms |
-| 港台电视32 | 香港 | SUSPECT | 返回网页而非视频流 | 30ms |
-| 澳门体育 | 香港 | SUSPECT | 返回网页而非视频流 | 69ms |
-| 澳门综艺 | 香港 | SUSPECT | 返回网页而非视频流 | 22ms |
-| 翡翠台4K | 香港 | SUSPECT | 返回网页而非视频流 | 42ms |
+| CCTV-1 HD (1080p) | 央视 | DEAD | 返回提示文字而非视频流: the content is not available in your area | 38ms |
+| CCTV-4K HD (1080p) | 央视 | DEAD | 返回提示文字而非视频流: {"error":"\u9891\u9053 cctv4khd \u6ca1\u6709\u914d\u7f6e\u4efb\u4f55\u | 68ms |
+| CCTV-5+ (1080p) | 央视 | DEAD | 变体: HTTP 404 | 137ms |
+| CCTV-6 [Geo-blocked] | 央视 | DEAD | HTTP 500 | 1424ms |
+| CCTV-9 (576i) | 央视 | DEAD | 变体: 超时 >8.0s | 79ms |
+| CCTV-13 HD (1080p) | 央视 | DEAD | HTTP 429 | 2126ms |
+| CCTV-16 HD (1080p) | 央视 | DEAD | 返回提示文字而非视频流: the content is not available in your area | 20ms |
+| CCTV-5 体育 | 央视 | DEAD | 返回提示文字而非视频流: the content is not available in your area | 21ms |
+| CCTV-5 体育 | 央视 | DEAD | 返回提示文字而非视频流: the content is not available in your area | 20ms |
+| 珠江卫视 | 广东 | SUSPECT | 返回网页而非视频流 | 127ms |
+| 翡翠台 (线路2) | 香港 | SUSPECT | 返回网页而非视频流 | 43ms |
+| 明珠台 (线路2) | 香港 | SUSPECT | 返回网页而非视频流 | 44ms |
+| TVB Plus | 香港 | SUSPECT | 变体: 分片请求失败 ReadTimeout | 217ms |
+| CCTV+ 1 (600p) [Not 24/7] | 央视 | SUSPECT | 变体: 分片 HTTP 404 | 689ms |
+| 广东体育 | 广东 | SUSPECT | 分片请求失败 ReadTimeout | 400ms |
+| 广东体育 | 广东 | SUSPECT | 返回网页而非视频流 | 563ms |
+| 广东珠江 | 广东 | SUSPECT | 返回网页而非视频流 | 38ms |
+| 珠江卫视 | 广东 | SUSPECT | 返回网页而非视频流 | 43ms |
+| HOY78 | 香港 | SUSPECT | 返回网页而非视频流 | 220ms |
+| TVB Plus | 香港 | SUSPECT | 变体: 分片请求失败 ReadTimeout | 138ms |
+| 明珠台 | 香港 | SUSPECT | 返回网页而非视频流 | 43ms |
+| 有线新闻 | 香港 | SUSPECT | 返回网页而非视频流 | 44ms |
+| 港台电视31 | 香港 | SUSPECT | 返回网页而非视频流 | 56ms |
+| 港台电视32 | 香港 | SUSPECT | 返回网页而非视频流 | 35ms |
+| 澳门体育 | 香港 | SUSPECT | 返回网页而非视频流 | 52ms |
+| 澳门综艺 | 香港 | SUSPECT | 返回网页而非视频流 | 49ms |
+| 翡翠台4K | 香港 | SUSPECT | 返回网页而非视频流 | 37ms |
 
 ## 清单整理
 
-可用 158 条 → 去重合并后写进 `valid.m3u` 的 **82 条**。另有 33 条不进清单（付费频道 / 名字撞关键词的误采内容）。
+可用 155 条 → 去重合并后写进 `valid.m3u` 的 **78 条**。另有 32 条不进清单（付费频道 / 名字撞关键词的误采内容）。
 
 被剔除的内容：
 
-- `CCTV+ 1 (600p) [Not 24/7]`
+- `华丽翡翠台`
 - `CCTV+ 2 (600p) [Not 24/7]`
 - `CCTV-Billiards (1080p)`
 - `CCTV-Culture of Quality SD (1080p)`
@@ -223,7 +225,6 @@
 - `CCTV中学生`
 - `CGTN记录`
 - `Dongguan Comprehensive News Channel`
-- `Guangzhou TV`
 - `Shenzhen Satellite TV (2160p)`
 - `广东-汕头市小公园`
 - `梅州二套`
@@ -237,7 +238,6 @@
 - `RTHK TV 35 (1080p) [Geo-blocked]`
 - `Right Now TV (720p)`
 - `TVBS新闻台`
-- `华丽翡翠台`
 - `特种兵之火凤凰`
 
 台号规则：每个频道一个固定编号，不随本轮测通情况移动。某个台本轮没测通时台号留空，后面的台不会顶上来。央视组按显示顺序连续编号（CCTV-5 是 5、CCTV-5+ 是 6、CCTV-6 是 7），这样不管播放器按文件顺序还是按 tvg-chno 排，次序都一样。
@@ -251,13 +251,13 @@
 
 | 频道 | 延迟 | 分辨率 |
 |---|---|---|
-| CCTV-4 中文国际 | 21ms | - |
-| DD Sports | 22ms | 1920x1080 |
-| FIFA+ | 24ms | 1280x720 |
-| beIN SPORTS XTRA | 24ms | 1920x1080 |
-| Sportitalia | 43ms | 1920x1080 |
-| CGTN 财经 | 49ms | 1920x1080 |
-| ViuTV | 69ms | 1920x1080 |
-| 凤凰卫视香港台 | 70ms | - |
-| TyC Sports | 71ms | 1920x1080 |
-| HOY TV | 86ms | - |
+| TyC Sports | 31ms | 1920x1080 |
+| CCTV-4 中文国际 | 39ms | - |
+| NBC Sports NOW | 40ms | 1920x1080 |
+| beIN SPORTS XTRA | 45ms | 1920x1080 |
+| CCTV-12 社会与法 | 50ms | - |
+| CCTV-13 新闻 | 50ms | - |
+| CCTV-1 综合 | 51ms | - |
+| CCTV-11 戏曲 | 51ms | - |
+| CCTV-17 农业农村 | 51ms | - |
+| CCTV-14 少儿 | 52ms | - |
